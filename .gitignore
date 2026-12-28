@@ -1,0 +1,16 @@
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# SQLite temporary files
+*-journal
+*-shm
+*-wal
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
