@@ -13,6 +13,7 @@ VALUES (
     35000,
     '2027-01-01',
     'Active'
-);
+)
+ON CONFLICT(employee_id) DO NOTHING;
 
 SELECT * FROM employees;
